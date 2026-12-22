@@ -1,0 +1,30 @@
+{
+    "Logistic Regression": {
+        "Accuracy": 0.7381,
+        "Precision": 0.5043,
+        "Recall": 0.7888,
+        "F1 Score": 0.6152,
+        "ROC AUC": 0.8398
+    },
+    "Decision Tree": {
+        "Accuracy": 0.7331,
+        "Precision": 0.4976,
+        "Recall": 0.5508,
+        "F1 Score": 0.5228,
+        "ROC AUC": 0.6747
+    },
+    "Random Forest": {
+        "Accuracy": 0.77,
+        "Precision": 0.5731,
+        "Recall": 0.5241,
+        "F1 Score": 0.5475,
+        "ROC AUC": 0.8229
+    },
+    "XGBoost": {
+        "Accuracy": 0.7786,
+        "Precision": 0.5838,
+        "Recall": 0.5775,
+        "F1 Score": 0.5806,
+        "ROC AUC": 0.8325
+    }
+}
